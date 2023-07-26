@@ -1,0 +1,85 @@
+This first tutorial will walk you through the process of setting up a Miniconda environment on your computer. If you have already installed Miniconda (or Anaconda) then you can skip to Getting Started 02 - Installing and testing BCI Essentials Python
+
+## Step 1: Download Miniconda
+
+Miniconda is a lightweight version of Anaconda, a popular package manager and environment manager for Python. Follow the steps below to install Miniconda on your computer:
+
+1. Go to the Miniconda website: https://docs.conda.io/en/latest/miniconda.html
+2. Download the appropriate installer for your operating system (Windows, macOS, or Linux).
+3. Choose the installer for Python 3.9 or later.
+
+## Step 2: Install Miniconda
+
+Once you have downloaded the Miniconda installer, follow these steps to install it:
+
+### For Windows:
+
+1. Double-click the downloaded `.exe` file to launch the installer.
+2. Click "Next" on the Welcome screen.
+3. Read the license agreement and accept it if you agree.
+4. Choose "Just Me" when asked to select an install location.
+5. Leave the default installation path as it is (usually in the user's home directory) and click "Next."
+6. On the next screen, select "Add Miniconda3 to my PATH environment variable" to use Conda and Python from the Command Prompt or PowerShell. This is optional but recommended.
+7. Click "Install" to begin the installation.
+8. Once the installation is complete, click "Next" and then "Finish" to close the installer.
+
+### For macOS and Linux:
+
+1. Open a terminal window.
+2. Navigate to the directory where you downloaded the Miniconda installer.
+3. Make the installer script executable by running the following command (replace `Miniconda3-latest-MacOSX-x86_64.sh` with the actual filename):
+
+   ```bash
+   chmod +x Miniconda3-latest-MacOSX-x86_64.sh
+   ```
+
+4. Run the installer script:
+
+   ```bash
+   ./Miniconda3-latest-MacOSX-x86_64.sh
+   ```
+
+5. Follow the on-screen instructions, read the license agreement, and accept it if you agree.
+6. Choose the installation location. The default location is usually in your home directory, and you can press `Enter` to confirm it.
+7. When asked if you want to initialize Miniconda3, type `yes` and press `Enter`.
+8. Close and reopen your terminal to use the newly installed Miniconda.
+
+## Step 3: Create a Conda environment
+
+Now that you have Miniconda installed, you can create a new Conda environment named "bessy" using Python 3.9:
+
+1. Open a terminal or command prompt.
+
+2. Create the "bessy" environment with Python 3.9:
+
+   ```bash
+   conda create -n bessy python=3.9
+   ```
+
+   This command creates a new environment named "bessy" (-n flag) and installs Python version 3.9 in it.
+
+3. Activate the "bessy" environment:
+
+   For Windows:
+
+   ```bash
+   conda activate bessy
+   ```
+
+   For macOS and Linux:
+
+   ```bash
+   source activate bessy
+   ```
+
+   When activated, your command prompt will change to indicate that you are now in the "bessy" environment.
+
+4. Now, you can install packages and run Python scripts within the "bessy" environment without affecting your system-wide Python installation.
+
+5. To deactivate the "bessy" environment and return to your base environment, simply run:
+
+   ```bash
+   conda deactivate
+   ```
+
+That's it! You have successfully installed Miniconda and created a Conda environment named "bessy" with Python 3.9. You can now work within this environment for your Python projects without interfering with other installations on your computer. Remember to activate the environment whenever you want to work in it and deactivate it when you're done.
