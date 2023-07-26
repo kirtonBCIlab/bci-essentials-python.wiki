@@ -1,3 +1,5 @@
+Written by Brian Irvine with help from ChatGPT.
+
 This first tutorial will walk you through the process of setting up a Miniconda environment on your computer. If you have already installed Miniconda (or Anaconda) then you can skip to Getting Started 02 - Installing and testing BCI Essentials Python
 
 ## Step 1: Download Miniconda
