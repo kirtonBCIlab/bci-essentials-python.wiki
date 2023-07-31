@@ -94,4 +94,6 @@ To deactivate the "bessy" environment and return to your base environment, simpl
    conda deactivate
    ```
 
+## Step 6: Celebrate!!
+
 That's it! You have successfully installed Miniconda and created a Conda environment named "bessy" with Python 3.9. You have filled this environment with all the dependencies required to run BCI Essentials on your computer! You can now work within this environment for your Python projects without interfering with other installations on your computer. Remember to activate the environment whenever you want to work in it and deactivate it when you're done.
