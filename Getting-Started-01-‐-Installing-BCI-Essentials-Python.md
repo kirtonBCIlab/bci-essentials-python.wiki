@@ -73,7 +73,7 @@ Now that you have Miniconda installed, you can create a new Conda environment na
    For macOS and Linux:
 
    ```bash
-   source activate bessy
+   conda activate bessy
    ```
 
    When activated, your command prompt will change to indicate that you are now in the "bessy" environment.
