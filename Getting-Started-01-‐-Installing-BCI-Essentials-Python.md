@@ -1,6 +1,6 @@
 Written by Brian Irvine with help from ChatGPT.
 
-This first tutorial will walk you through the process of setting up a Miniconda environment on your computer. If you have already installed Miniconda (or Anaconda) then you can skip to Getting Started 02 - Installing and testing BCI Essentials Python
+This first tutorial will walk you through the process of setting up a Miniconda environment on your computer. If you have already installed Miniconda (or Anaconda) then you can skip to Step 3: Create a Conda Environment.
 
 ## Step 1: Download Miniconda
 
@@ -78,10 +78,20 @@ Now that you have Miniconda installed, you can create a new Conda environment na
 
 4. Now, you can install packages and run Python scripts within the "bessy" environment without affecting your system-wide Python installation.
 
-5. To deactivate the "bessy" environment and return to your base environment, simply run:
+## Step 4: Install BCI Essentials
+
+BCI Essentials can be installed with pip. This may take a few minutes.
+
+   ```bash
+   pip install bci-essentials
+   ```
+
+## Step 5: Deactivate your Conda Environment (optional)
+
+To deactivate the "bessy" environment and return to your base environment, simply run:
 
    ```bash
    conda deactivate
    ```
 
-That's it! You have successfully installed Miniconda and created a Conda environment named "bessy" with Python 3.9. You can now work within this environment for your Python projects without interfering with other installations on your computer. Remember to activate the environment whenever you want to work in it and deactivate it when you're done.
+That's it! You have successfully installed Miniconda and created a Conda environment named "bessy" with Python 3.9. You have filled this environment with all the dependencies required to run BCI Essentials on your computer! You can now work within this environment for your Python projects without interfering with other installations on your computer. Remember to activate the environment whenever you want to work in it and deactivate it when you're done.
