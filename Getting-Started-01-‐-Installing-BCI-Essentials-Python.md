@@ -60,6 +60,8 @@ Now that you have Miniconda installed, you can create a new Conda environment na
 
    This command creates a new environment named "bessy" (-n flag) and installs Python version 3.9 in it.
 
+   Note: If this step fails, it is likely that miniconda was not added correctly to your PATH. If this is the case, there are many online tutorials showing "How to add miniconda to PATH", you can alternatively run these commands from the Anaconda Prompt if you don't want to add miniconda to PATH.
+
 3. Activate the "bessy" environment:
 
    For Windows:
