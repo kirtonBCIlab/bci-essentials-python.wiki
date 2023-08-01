@@ -8,7 +8,8 @@ Miniconda is a lightweight version of Anaconda, a popular package manager and en
 
 1. Go to the Miniconda website: https://docs.conda.io/en/latest/miniconda.html
 2. Download the appropriate installer for your operating system (Windows, macOS, or Linux). 
-* For macOS, choose the version appropriate for your hardware (macOS Intel x86 or macOS Apple M1)
+* For **macOS**, choose the version appropriate for your chipset (macOS Intel x86 or macOS Apple M series).
+* To determine your chipset, go to "About this Mac" ( button on top left corner of menu bar > First item on the menu). The information will be listed beside "Chip".
 3. Choose the installer for Python 3.9 or later.
 
 ## Step 2: Install Miniconda
