@@ -7,7 +7,7 @@ This first tutorial will walk you through the process of setting up a Miniconda 
 Miniconda is a lightweight version of Anaconda, a popular package manager and environment manager for Python. Follow the steps below to install Miniconda on your computer:
 
 1. Go to the Miniconda website: https://docs.conda.io/en/latest/miniconda.html
-2. Download the appropriate installer for your operating system (Windows, macOS, or Linux).
+2. Download the appropriate installer for your operating system (Windows, macOS, or Linux). For macOS, choose the version appropriate for your hardware (macOS Intel x86 or macOS Apple M1)
 3. Choose the installer for Python 3.9 or later.
 
 ## Step 2: Install Miniconda
