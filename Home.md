@@ -6,7 +6,7 @@ Welcome to the BCI-Essentials-Python wiki! This library contains python modules 
 # Tutorials
 * [Tutorial 1]()
 * [Tutorial 2]()
-* [Tutorial 2]()
+* [Tutorial 3]()
 
 # API reference
 [API documentation](https://anup2ladder.github.io/bessyPy/bci_essentials.html)
