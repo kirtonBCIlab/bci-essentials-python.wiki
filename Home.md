@@ -16,4 +16,4 @@ This tutorial covers how to extract EEG from an XDF file for data which was coll
 * [Tutorial 4 - SSVEP]()
 
 # API reference
-[API documentation](https://anup2ladder.github.io/bessyPy/bci_essentials.html)
+[API documentation](https://anup2ladder.github.io/bessyPy)
