@@ -1,4 +1,4 @@
-Welcome to the BCI-Essentials-Python wiki! This library contains python modules and scripts for the processing of EEG-based BCI. These modules are specifically designed to be equivalent whether run offline or online.
+Welcome to the [`bci-essentials-python`](https://github.com/kirtonBCIlab/bci-essentials-python) wiki! This library contains python modules and scripts for the processing of EEG-based BCI. These modules are specifically designed to be equivalent whether run offline or online.
 
 # Getting started
 BCI Essentials requires Python 3.9 or later. To install for Windows, MacOS or Linux:
