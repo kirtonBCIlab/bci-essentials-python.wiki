@@ -11,9 +11,11 @@ More detailed instructions on installing BCI-Essentials-Python (such as setting 
 # Tutorials
 * [Tutorial 1 - Show me the Data!](https://github.com/brianjohannes/bessy-python-tutorials/blob/main/01_show_me_the_data.ipynb)
 This tutorial covers how to extract EEG from an XDF file for data which was collected using BCI Essentials Python. It also goes through the steps of filtering and plotting your raw EEG.
-* [Tutorial 2 - P300]()
-* [Tutorial 3 - MI]()
-* [Tutorial 4 - SSVEP]()
+* [Tutorial 2 - SSVEP offline processing](https://github.com/kirtonBCIlab/bci-essentials-python/blob/main/tutorials/02_SSVEP_offline_processing.ipynb)
+This tutorial covers how to do offline pre-processing, visualization and classification of SSVEP data.
+* [Tutorial X - P300]() – In progress
+* [Tutorial X - MI]() – In progress
+
 
 # API reference
 [API documentation](https://kirtonbcilab.github.io/APIdocs-for-bci-essentials-python)
