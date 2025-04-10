@@ -1,0 +1,1 @@
+![Epoch + Trial Dictionary Diagram - corrected](https://github.com/user-attachments/assets/ba84246d-d309-4d33-9c89-bed94d5ee4c6)
