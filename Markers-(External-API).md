@@ -28,7 +28,7 @@ The primary data driver and communication structure used by BCI Essentials are p
 | Name | Description |
 | --- | --- |
 | count | Number of selectable stimulus-presenting objects |
-| target | Index of intended selection target in the training sequence *(-1 if not training)* |
+| target | Index of intended selection target in the training sequence: **`-1` For Predictions** *(not training)* |
 | length | Time length in seconds of training or classification epoch|
 | ...frequencies | Spread list of stimulus objects frequencies |
 | active | Index/Indices of object(s) presenting stimulus |
@@ -40,6 +40,6 @@ All fields referencing the "index" of an object or class are 1-indexed with rega
 BCI Essentials provides a single type of meaningful response: predictions. A receipt is also provided for each marker sent, along with periodic pings.
 | Format | Description
 | --- | --- |
-| `[#]` | Prediction sent in response to the end of a trial or an epoch marker with no train target as relevant to the paradigm used |
+| `[#]` | Prediction sent in response to an epoch marker with no train target (`-1`) or the end of a trial as relevant to the paradigm used |
 | `ping` | Sent periodically to test and keep the LSL connection alive |
 | `marker received: ...` | Confirmation of receipt for a [command](#command-markers) or [event](#event-markers) marker |
