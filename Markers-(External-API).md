@@ -24,6 +24,10 @@ The primary data driver and communication structure used by BCI Essentials are p
 | `p300,s,{count},{target},{active}` | `p300,s,8,3,1` | Instance of stimulus presentation for a specific object, triggered as part of a flashing routine |
 | `p300,m,{count},{target},{...active}` | `p300,m,8,3,1,3,5,7` | Instance of stimulus presentation for multiple objects simultaneously, triggered as part of a flashing routine |
 
+## Training vs Classification Markers
+Certain markers indicate that associated data should be used in *building* a classifier while other markers indicate that associated data should be evaluated *using* a classifier. This distinction is indicated by the specification of a training target.  
+***Only markers sent with a `target` or `-1` will result in predictions unless otherwise configured.***
+
 ## Marker Parameters
 | Name | Description |
 | --- | --- |
