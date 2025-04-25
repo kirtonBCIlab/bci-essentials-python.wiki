@@ -11,6 +11,7 @@ Some markers are explicit strings sent to indicate a change of state, directly c
 | `Trial Ends` | Process and classify data from a trial if relevant to the paradigm |
 | `Training Complete` | Update classifier based on training data |
 | `Train Classifier` | Update classifier based on training data |
+| `Update Classifier` | Update classifier based on training data |
 | `Done with all RS collection` | Process resting state data |
 
 # Event Markers
