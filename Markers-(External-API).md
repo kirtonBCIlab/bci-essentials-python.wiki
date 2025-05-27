@@ -27,7 +27,7 @@ The primary data driver and communication structure used by BCI Essentials are p
 
 ## Training vs Classification Markers
 Certain markers indicate that associated data should be used in *building* a classifier while other markers indicate that associated data should be evaluated *using* a classifier. This distinction is indicated by the specification of a training target.  
-***Only markers sent with a `target` or `-1` will result in predictions unless otherwise configured.***
+***Only markers sent with a `target` of `-1` will result in predictions unless otherwise configured.***
 
 ## Marker Parameters
 | Name | Description |
