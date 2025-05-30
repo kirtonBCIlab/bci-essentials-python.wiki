@@ -72,6 +72,11 @@ BCI Essentials can be installed with pip. This may take a few minutes.
    ```bash
    pip install bci-essentials
    ```
+To contribute to the `bci-essentials` package, install in editable mode by running from the bci-essentials-python directory
+   ```bash
+   pip install bci-essentials -e .
+   ```
+If any of the `pip` packages fails to install with the instructions in this step, try installing them manually using conda (e.g., `conda install mne-lsl).
 
 ## Step 5: Deactivate your Conda Environment (optional)
 To deactivate the "bessy" environment and return to your base environment, simply run:
